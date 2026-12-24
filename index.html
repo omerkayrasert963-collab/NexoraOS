@@ -77,16 +77,15 @@
       letter-spacing: -0.01em;
     }
     .brand-logo {
-      width: 64px;
-      height: 64px;
-      border-radius: 8px;
-      background: linear-gradient(135deg, var(--accent), var(--accent-2));
+      width: 72px;
+      height: 72px;
+      border-radius: 14px;
+      object-fit: contain;
+      overflow: hidden;
       display: grid;
       place-items: center;
-      font-weight: 800;
-      color: #fff;
-      box-shadow: 0 4px 14px var(--accent-glow);
-    }
+      box-shadow: 0 4px 16px var(--accent-glow);
+  }
     .nav-links {
       display: flex;
       gap: 28px;
@@ -430,7 +429,7 @@
   <nav class="nav">
     <div class="container nav-inner">
       <a href="#" class="brand">
-        <img src="logo.png" alt="NexoraOS Logo" style="height: 36px; width: auto; border-radius: 6px;">
+        <img src="logo.png" alt="NexoraOS Logo" style="width: 72px; height: 72px; object-fit: contain;">
         <span>NexoraOS</span>
       </a>
       <div class="nav-links">
