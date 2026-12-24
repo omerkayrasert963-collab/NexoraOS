@@ -66,7 +66,7 @@
       display: flex;
       align-items: center;
       justify-content: space-between;
-      height: 64px;
+      height: 100px;
     }
     .brand {
       display: flex;
@@ -77,15 +77,16 @@
       letter-spacing: -0.01em;
     }
     .brand-logo {
-      width: 72px;
-      height: 72px;
-      border-radius: 14px;
-      object-fit: contain;
-      overflow: hidden;
+      width: 32px;
+      height: 32px;
+      border-radius: 8px;
+      background: linear-gradient(135deg, var(--accent), var(--accent-2));
       display: grid;
       place-items: center;
-      box-shadow: 0 4px 16px var(--accent-glow);
-  }
+      font-weight: 800;
+      color: #fff;
+      box-shadow: 0 4px 14px var(--accent-glow);
+    }
     .nav-links {
       display: flex;
       gap: 28px;
@@ -429,7 +430,7 @@
   <nav class="nav">
     <div class="container nav-inner">
       <a href="#" class="brand">
-        <img src="logo.png" alt="NexoraOS Logo" style="width: 72px; height: 72px; object-fit: contain;">
+        <img src="logo.png" alt="NexoraOS Logo" style="height: 84px; width: 84px; border-radius: 14px; object-fit: cover;">
         <span>NexoraOS</span>
       </a>
       <div class="nav-links">
@@ -444,6 +445,9 @@
   <!-- HERO -->
   <header class="hero">
     <div class="container">
+      <div style="display: flex; justify-content: center; margin-bottom: 24px;">
+        <img src="logo.png" alt="NexoraOS Logo" style="width: 120px; height: 120px; border-radius: 14px; object-fit: cover; box-shadow: 0 8px 32px var(--accent-glow);">
+      </div>
       <div class="badge"><span class="badge-dot"></span> Nexora 1 — İlk Sürüm Yayında</div>
       <h1>Windows'un kolaylığı,<br><span class="grad">macOS'un estetiği,</span><br>Linux'un özgürlüğü.</h1>
       <p>Nexora 1, Debian 12 (bookworm) tabanlı, KDE Plasma masaüstüyle güçlendirilmiş modern bir Linux dağıtımdır. Windows ve macOS'un en sevilen özelliklerini tek bir sistemde birleştirir; üstüne kendi özgün araçlarını ekler.</p>
